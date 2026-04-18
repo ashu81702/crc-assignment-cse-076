@@ -1,0 +1,35 @@
+import java.util.Scanner;
+
+public class ConcatenateStrings {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+               System.out.print("Enter first string: ");
+        String s1 = sc.nextLine();
+
+        System.out.print("Enter second string: ");
+        String s2 = sc.nextLine();
+
+        char ch1[] = s1.toCharArray();
+        char ch2[] = s2.toCharArray();
+        char result[] = new char[ch1.length + ch2.length];
+
+        int i = 0;
+
+        // Copy first string
+        for(int j = 0; j < ch1.length; j++) {
+            result[i++] = ch1[j];
+        }
+
+                for(int j = 0; j < ch2.length; j++) {
+            result[i++] = ch2[j];
+        }
+
+        // Convert to string
+        String finalStr = new String(result);
+
+               System.out.println("Concatenated String: " + finalStr);
+
+        sc.close();
+    }
+}

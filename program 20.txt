@@ -1,0 +1,12 @@
+import java.util.*;
+class Main{
+public static void main(String[]args){
+Scanner s=new Scanner(System.in);
+int n=s.nextInt(),a1=0,a2=1;
+for(int i=1;i<=n;i++){
+System.out.print(a1+" ");
+int t=a1+a2;
+a1=a2;
+a2=t;
+}
+}}

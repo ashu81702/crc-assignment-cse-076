@@ -1,0 +1,11 @@
+import java.util.*;
+class Main{
+public static void main(String[]args){
+Scanner s=new Scanner(System.in);
+double A=s.nextDouble(),B=s.nextDouble(),C=s.nextDouble();
+double d=B*B-4*A*C;
+double r1=(-B+Math.sqrt(d))/(2*A);
+double r2=(-B-Math.sqrt(d))/(2*A);
+System.out.println(r1);
+System.out.println(r2);
+}}

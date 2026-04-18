@@ -1,0 +1,16 @@
+import java.util.*;
+class Main{
+public static void main(String[]args){
+Scanner s=new Scanner(System.in);
+String str=s.nextLine();
+Stack<Character>st=new Stack<>();
+for(char c:str.toCharArray()){
+if(c=='(')st.push(c);
+else if(c==')'){
+if(st.empty()){System.out.println("No");return;}
+st.pop();
+}
+}
+if(st.empty())System.out.println("Yes");
+else System.out.println("No");
+}}

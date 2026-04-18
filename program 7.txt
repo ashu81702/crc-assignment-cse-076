@@ -1,0 +1,10 @@
+import java.util.*;
+class Main{
+public static void main(String[]args){
+Scanner s=new Scanner(System.in);
+float r=s.nextFloat();
+float ar=3.14f*r*r;
+float c=2*3.14f*r;
+System.out.println(ar);
+System.out.println(c);
+}}

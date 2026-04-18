@@ -1,0 +1,13 @@
+class Node{
+int d;
+Node n;
+Node(int x){d=x;}
+}
+class Main{
+public static void main(String[]a){
+Node top=null;
+Node t=new Node(5);
+t.n=top;
+top=t;
+System.out.println(top.d);
+}}
